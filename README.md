@@ -2,7 +2,7 @@
 
 Test harness for **exact change data capture (CDC) of keyless tables with identical duplicate rows**, as studied in:
 
-> "Exact Change Data Capture for Keyless Tables with Duplicate Rows: An Indistinguishability Argument and an Empirical Study of MySQL, MariaDB, PostgreSQL and SQL Server," manuscript under review, 2026.
+> "Exact Change Data Capture for Keyless Tables with Duplicate Rows: An Indistinguishability Argument and a Four-Engine Study," accepted at the 2027 IEEE 17th Annual Computing and Communication Workshop and Conference (CCWC), Las Vegas, NV, USA, January 2027.
 
 ## The question
 
